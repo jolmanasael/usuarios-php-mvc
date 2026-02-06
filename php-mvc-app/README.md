@@ -26,7 +26,8 @@ Una aplicación web completa desarrollada con arquitectura **MVC (Model-View-Con
 
 ```bash
 cd /ruta/a/tu/servidor/web
-git clone <repositorio> php-mvc-app
+git clone https://github.com/jolmanasael/usuarios-php-mvc.git php-mvc-app
+
 ```
 
 ### 2. Configurar la base de datos
@@ -43,7 +44,7 @@ O importar `database.sql` desde phpMyAdmin.
 
 ```php
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'mvc_app');
+define('DB_NAME', 'github_mvc_app');
 define('DB_USER', 'root');
 define('DB_PASS', 'tu_contraseña');
 ```
